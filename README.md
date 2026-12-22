@@ -102,6 +102,15 @@ Contributions are welcome! Feel free to fork, open issues, or submit pull reques
 
 ---
 
+## 👥 Team
+
+This was a team project by:
+
+- Youssef Elsafty ([@youssef-elsafty](https://github.com/youssef-elsafty))
+- Abdelrahman Sami ([@abdelrahman-abozarifa04](https://github.com/abdelrahman-abozarifa04))
+- Ahmed Elshafei
+- Abdelrahman Ahmed ([@Abdelrahman5ames](https://github.com/Abdelrahman5ames))
+
 ## 📧 Contact
 
 **Youssef Elsafty**
