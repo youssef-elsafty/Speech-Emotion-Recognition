@@ -6,23 +6,20 @@ A machine learning and signal processing project that detects human emotions fro
 
 ## 📋 Dataset / Input Overview
 
-* **Input:** Speech audio samples (e.g., `.wav` files) containing spoken sentences with different emotional tones.
-* **Target Labels:** Emotions such as *happy*, *sad*, *angry*, *neutral*, etc. (based on dataset or labeling).
-* **Features:**
+* **Input:** `.wav` speech clips whose file names carry the emotion code (for example `03-01-05-...wav`).
+* **Labels (8):** neutral, calm, happy, sad, angry, fearful, disgust, surprised.
+* **Features:** 40 MFCCs, chroma, zero crossing rate, spectral contrast and tonnetz, extracted with Librosa after adding light noise.
 
-  * MFCCs (Mel-frequency cepstral coefficients)
-  * Chroma features
-  * Mel spectrogram
-  * Zero Crossing Rate, Spectral Centroid, etc.
+The audio files are not included in this repository.
 
 ---
 
 ## 🚀 Features
 
-* **Audio Feature Extraction:** Extracts MFCCs, Chroma, and other acoustic features from speech.
-* **Emotion Classification:** Predicts the emotional state of the speaker.
-* **Data Visualization:** Plots feature distributions and confusion matrices.
-* **Scalable:** Can adapt to different datasets or more emotion categories.
+* **Audio Feature Extraction** with Librosa
+* **Emotion Classification** into eight emotions
+* **Model Comparison** between four classic classifiers
+* **Data Visualization** of features and results
 
 ---
 
@@ -38,21 +35,10 @@ A machine learning and signal processing project that detects human emotions fro
 
 ## 📈 Methodology
 
-1. **Preprocessing:**
-
-   * Loads audio files, normalizes volume, trims silence.
-2. **Feature Extraction:**
-
-   * Computes MFCCs, chroma, and mel spectrogram features using Librosa.
-3. **Model Training:**
-
-   * Uses classifiers like SVM, Random Forest, or MLP (depending on your notebook).
-4. **Evaluation:**
-
-   * Computes accuracy, precision, recall, and displays a confusion matrix.
-5. **Prediction:**
-
-   * Allows input of new audio samples for emotion prediction.
+1. Read the emotion label from each file name.
+2. Extract the audio features, with noise added as augmentation.
+3. Scale the features and split the data into training and test sets.
+4. Train Random Forest, linear SVM, KNN and Naive Bayes, then compare them.
 
 ---
 
@@ -74,25 +60,25 @@ pip install -r requirements.txt
 ### Run the notebook:
 
 ```bash
-jupyter notebook Speech_Project_(Emotion_Analysis_from_Speech).ipynb
+jupyter notebook "Speech_Project_(Emotion_Analysis_from_Speech).ipynb"
 ```
 
-### How to test:
-
-* Run the cells to train the model on your dataset.
-* Load a new audio file to predict its emotional state.
+Set `DATA_PATH` in the notebook to the folder that holds your audio files.
 
 ---
 
 ## 📊 Results
 
-* **Model Accuracy:** See the evaluation cells in the notebook
-* **Sample Prediction:**
+Accuracy on the 288 test clips (eight classes, so random guessing gives about 12.5%):
 
-  ```
-  Input Audio: sample_happy.wav
-  Predicted Emotion: Happy
-  ```
+| Model | Accuracy |
+|---|---|
+| **Random Forest** | **56.9%** |
+| SVM (linear) | 54.2% |
+| KNN | 47.6% |
+| Naive Bayes | 37.9% |
+
+Anger, calm and surprise are the easiest to recognise. Neutral, happy and sad are the hardest, and are the first thing to improve.
 
 ---
 
