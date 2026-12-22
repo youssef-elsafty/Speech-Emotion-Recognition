@@ -61,7 +61,7 @@ A machine learning and signal processing project that detects human emotions fro
 ### Clone the repository:
 
 ```bash
-git clone https://github.com/abdelrahman-abozarifa04/Speech-Emotion-Recognition.git
+git clone https://github.com/youssef-elsafty/Speech-Emotion-Recognition.git
 cd Speech-Emotion-Recognition
 ```
 
@@ -86,7 +86,7 @@ jupyter notebook Speech_Project_(Emotion_Analysis_from_Speech).ipynb
 
 ## 📊 Results
 
-* **Model Accuracy:** \[Add your achieved accuracy or metrics here]
+* **Model Accuracy:** See the evaluation cells in the notebook
 * **Sample Prediction:**
 
   ```
@@ -104,10 +104,10 @@ Contributions are welcome! Feel free to fork, open issues, or submit pull reques
 
 ## 📧 Contact
 
-**Abdelrahman Abozarifa**
+**Youssef Elsafty**
 
-* GitHub: [@abdelrahman-abozarifa04](https://github.com/abdelrahman-abozarifa04)
-* Email: [as0144549@gmail.com](mailto:as0144549@gmail.com)
+* GitHub: [@youssef-elsafty](https://github.com/youssef-elsafty)
+* Email: [youssef.esafty5678@gmail.com](mailto:youssef.esafty5678@gmail.com)
 
 ---
 
@@ -117,10 +117,4 @@ Thanks to the open-source community for tools like Librosa and Scikit-learn that
 
 ---
 
-✅ If you’d like, I can also generate:
 
-* A `requirements.txt` based on your notebook imports
-* A sample `.gitignore`
-* Or example `audio` folders & loading scripts.
-
-Just tell me! 🚀
